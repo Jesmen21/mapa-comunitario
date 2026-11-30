@@ -339,6 +339,98 @@ navegador**.
 
 ---
 
+## 5 · El rastro del dinero · por qué NO se puede seguir en SECOP II
+
+Cuarta tanda, sobre el hilo 3.4 del dossier. **La conclusión no es que falte
+mirar: es que esta fuente, por construcción, no lo muestra.**
+
+### 5.1 · Una cifra falsa, cazada antes de escribirla
+
+Una primera consulta por entidades «de gestión del riesgo de desastres» desde el
+sismo devolvió **216 contratos, $11.458 millones en valor y $534 millones
+pagados**. Escrito así, cualquiera lo lee como **la UNGRD**.
+
+**Es falso, y por completo.** Desglosadas las 216, las entidades son:
+**Valle del Cauca (115), Casanare (72) y Cundinamarca (29)** — tres secretarías
+**departamentales**, ninguna es la UNGRD, y dos no tienen relación con el
+terremoto.
+
+**Queda escrito como caso**, porque es la clase A en su forma más barata y van
+**siete**: *una cifra que sale mecánicamente bien y no significa lo que parece,
+porque nadie comprobó sobre qué conjunto se calculó.* El discriminante costaba
+**una consulta**: agrupar por entidad antes de sumar. **La regla práctica: ante
+un agregado, nunca se publica el total sin haber visto la lista que lo compone.**
+
+### 5.2 · La UNGRD de verdad: siete contratos, y ninguno es reconstrucción
+
+Con el nombre correcto —la entidad se llama **`UNGRD`** a secas en SECOP II, con
+679 contratos históricos—, desde el **10 de agosto de 2026**:
+
+| | |
+|---|---|
+| **Contratos** | **7** |
+| **Valor** | **$154.766.666** |
+| **Pagado** | **$14.436.568** |
+| **Facturado** | $40.436.568 |
+
+Y lo que son, que es lo que importa: el mayor es **$37,8 millones a una persona
+natural**; siguen **$31,2 millones** a otra, **$30 millones a la Imprenta
+Nacional**, **$20 millones a Servicios Postales**, y tres contratos de
+**$11 a $13 millones** a personas naturales. **Ninguno es obra, vivienda,
+demolición ni atención de damnificados.** Son gastos administrativos corrientes.
+
+### 5.3 · Lo que eso SÍ permite afirmar, y lo que NO
+
+**NO se puede decir «la UNGRD no ha contratado para el terremoto».** Sería la
+misma clase de error de 5.1, un peldaño más arriba: **la ausencia en una fuente
+no es ausencia en el mundo** (v861, v1123). Hay al menos tres explicaciones
+legítimas que esta consulta no descarta: que los recursos se ejecuten por el
+**Fondo Nacional de Gestión del Riesgo**, que es un patrimonio autónomo con
+fiduciaria y nombre propio; que la contratación de urgencia manifiesta se
+publique por otra vía; y que los **$100.000 millones de subsidios de arriendo**
+se muevan como **giros y no como contratos** — un subsidio no es un contrato.
+
+**Lo que SÍ se puede afirmar, y es el hallazgo estructural de esta tanda:**
+
+> **El dinero de la reconstrucción no es rastreable en SECOP II.**
+
+Y se sostiene en **dos mediciones que apuntan al mismo sitio**: el **Fondo
+Milagro** aparece con sus contratos en **valor cero**, porque una fiducia y un
+convenio no cargan valor; y la **UNGRD** aparece con siete contratos
+administrativos. **Las dos cosas son consistentes con una sola causa: la plata se
+mueve dentro de patrimonios autónomos, y SECOP II no expone lo que pasa adentro.**
+
+**Esto no es una acusación.** Un patrimonio autónomo es una figura legal y
+ordinaria para administrar recursos de desastre, y la propia Corte avaló la
+emergencia. **Es una afirmación sobre la VISIBILIDAD**, y como tal es la que hay
+que publicar: no «no se ha girado», sino **«no es verificable en la fuente
+pública de contratación»**, que es un hecho sobre el instrumento y no sobre la
+conducta de nadie.
+
+**Y dice dónde mirar**, que es lo que convierte un vacío en tarea y no en muro
+(v849, v1065): **los informes mensuales al Congreso** que la adición
+presupuestal le impuso al Fondo. Es la única fuente identificada que, por
+mandato, tendría que traer lo girado.
+
+### 5.4 · Riohacha: $419,9 millones contra $22.000 millones anunciados
+
+Buscando **drenaje** en **Riohacha** desde el 1 de septiembre, SECOP II devuelve
+**un solo contrato**: la **Alcaldía Distrital de Riohacha**, contrato
+**565-2026**, firmado el **7 de octubre**, por **$419.934.011**, **pagado $0**,
+con VG & JJ Soluciones de Ingeniería Integral S.A.S.
+
+El anuncio del 17 de septiembre fue de **$22.000 millones** para el drenaje
+pluvial. **$419,9 millones es el 1,9 % de eso.**
+
+**Y la misma cautela de 5.3, que acá es obligatoria porque la tentación es
+grande:** esto **no demuestra** que los $22.000 millones no existan. El contrato
+podría venir después, ir por otra entidad, o describirse con otra palabra que
+«drenaje». **Lo medido es:** al 30 de noviembre, en SECOP II, con ese criterio,
+**consta un contrato de $419,9 millones y ningún pago**. Se publica así, con el
+criterio de búsqueda escrito al lado, **o no se publica**.
+
+---
+
 ## 3 · Lo que esta tanda NO hace
 
 * **El articulado del PL 477 sigue sin leerse**, así que **el punto de Portafolio
@@ -362,4 +454,8 @@ navegador**.
   control automático sobre decretos de la emergencia. `pendiente`
 * **El buscador de expedientes de la Secretaría de la Corte no se usó**, que es
   lo que cerraría del todo el renglón de la ley de mérito. `pendiente`
+* **El Fondo Nacional de Gestión del Riesgo no se buscó por su nombre propio**,
+  y es la hipótesis principal de dónde está el dinero. `pendiente`
+* **Los informes mensuales al Congreso del Fondo Milagro no se buscaron.** Es la
+  única fuente identificada que por mandato traería lo girado. `pendiente`
 * **Nada se cargó al registro.** `pendiente`
