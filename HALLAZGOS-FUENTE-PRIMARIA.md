@@ -239,6 +239,106 @@ Esos resultados se descartaron y no entran a ninguna cuenta.
 
 ---
 
+## 4 · La Corte Constitucional · lo que confirma y lo que NO está
+
+### 4.1 · Cómo se llegó, porque es reutilizable
+
+`corteconstitucional.gov.co` y `presidencia.gov.co` **sirven una cáscara vacía a
+`curl`**: son aplicaciones de JavaScript que pintan el contenido en el navegador.
+Es un **sexto tipo de bloqueo**, distinto de los cinco anteriores, y se lee
+exactamente igual que un sitio sin contenido.
+
+**Tiene cura y está en este contenedor:** Chromium y Playwright vienen
+instalados. Renderizando la página —**sin desactivar la verificación TLS, que el
+README prohíbe: se confía en la CA del proxy**— el sitio aparece entero. Y
+mirando el tráfico de la propia página se halla su API:
+**`/webapi/api/Elastic/Consulta`**, con **1.029 comunicados indexados**.
+
+**Queda escrito porque sirve para los demás:** ante un sitio del Estado que
+contesta 200 con poco contenido, la pregunta no es si está caído — es si es una
+SPA.
+
+### 4.2 · C-366 de 2026 confirmada, con su expediente
+
+El dossier decía «se menciona **C-366**, sin confirmar». **Confirmada, de la
+propia Corte**, en el **Comunicado 34** (sesiones del 9 y 11 de noviembre,
+publicado el 13):
+
+* **Sentencia C-366/26, del 11 de noviembre.** M.P. **Juan Carlos Cortés
+  González**. **Expedientes RE-409 y RE-410AC.**
+* La emergencia del terremoto del 10 de agosto **es EXEQUIBLE**, condicionada.
+* **El ámbito territorial queda limitado** a los municipios que registraron
+  afectación según el **Reporte Situacional No. 054 de la UNGRD** —el dossier
+  decía «informe 54», y el número es correcto— y a los demás de esos
+  departamentos **que demuestren afectación concreta con soporte técnico**.
+* **Impide usarla para problemas estructurales** y fija la forma de ejecución de
+  las medidas financieras.
+* **Y algo que el dossier no tenía: la Corte EXHORTÓ al presidente** a adoptar y
+  ejecutar las acciones de atención **previstas en el ordenamiento ordinario**.
+
+**Y corrige a El Tiempo**, que atribuyó la decisión a la «Corte Suprema»: es de
+la **Sala Plena de la Corte Constitucional**, y ahora consta en su comunicado.
+
+### 4.3 · Existe un Comunicado 36, y el dossier solo conocía hasta el 35
+
+La lista completa de 2026 —**37 comunicados**— se bajó del índice. El más
+reciente es el **36, de la sesión del 26 de noviembre**, publicado el 27, con
+**47 páginas** y nueve sentencias (C-386 a C-394 y SU-391), expedientes D-16913,
+D-17150, D-17331, D-17484, D-17514, **RE-401 y RE-430**.
+
+**Los dos RE nuevos importan**, porque «RE» es revisión de decreto legislativo de
+estado de excepción: **hay más control automático sobre decretos de la emergencia
+del que el dossier registra**, y ninguno está mirado.
+
+### 4.4 · EL NEGATIVO, que es el hallazgo de esta sección
+
+**La Corte NO ha publicado decisión sobre las objeciones a la ley de mérito.**
+
+Se comprobó así, y el método importa tanto como el resultado: las objeciones
+presidenciales se tramitan bajo expediente **«OP-»**, y en los **cuatro
+comunicados** del 28 de octubre al 26 de noviembre —33, 34, 35 y 36, leídos
+enteros— **no aparece ningún expediente OP-**, ni «plantas globales», ni
+«056/2024», ni «345/2024». Las únicas coincidencias de «mérito» y «requisitos
+mínimos» son prosa jurídica de otros casos.
+
+**Esto convierte un «no se halló» en una medición.** El renglón de la
+`LISTA-QUE-SIGUE` ya no descansa en que una búsqueda no encontró nada: descansa
+en que **los comunicados oficiales de la Sala Plena, en el periodo revisado, no
+contienen esa decisión**.
+
+**Y su límite va escrito, porque sin él la afirmación sería más grande de lo que
+el material aguanta:** son **cuatro comunicados**, no el año entero, y un
+comunicado recoge las decisiones que la Sala decide comunicar. **No se puede
+decir «la Corte no ha fallado»** — se dice **«no consta decisión publicada en los
+comunicados 33 a 36»**, que es lo que se comprobó. Cerrarlo del todo pide el
+buscador de expedientes de la Secretaría, que es otra tanda.
+
+### 4.5 · Presidencia pide CAPTCHA, y ahí se para
+
+El Comunicado 34 cita la ubicación **oficial** del texto de los decretos 1261 y
+1348: `dapre.presidencia.gov.co/normativa/normativa/`. Es un enlace **observado
+en una fuente primaria**, así que se pidió abrir ese host — y se abrió.
+
+**No sirve igual.** El sitio está detrás de un WAF que responde con un desafío
+`bobcmn` / `TSPD`, y al renderizarlo con el navegador real contesta:
+
+> *«Esta solicitud es para verificar si usted es un visitante humano y prevenir
+> envío de solicitudes automatizadas… ¿Cuál es el código de la imagen?»*
+
+**Es un CAPTCHA, es decir una negativa explícita a clientes automáticos, y no se
+rodea.** Se registra y se para. Eso explica además por qué
+`www.presidencia.gov.co` devolvía 31 KB sin un solo enlace: **era el mismo
+desafío**, no una página vacía.
+
+**Consecuencia para el dossier, y hay que decirla:** el **texto de los decretos
+sigue sin leerse** —ni el 1261, ni el 1379 del Fondo Milagro, ni los ~190 sin
+identificar—, y ahora por una razón distinta de la del Diario Oficial. **Las dos
+rutas al texto de un decreto están cerradas por causas diferentes: una por 502,
+la otra por CAPTCHA.** Lo que sí funciona es **un humano en su propio
+navegador**.
+
+---
+
 ## 3 · Lo que esta tanda NO hace
 
 * **El articulado del PL 477 sigue sin leerse**, así que **el punto de Portafolio
@@ -256,4 +356,10 @@ Esos resultados se descartaron y no entran a ninguna cuenta.
   tendría son los informes mensuales al Congreso. `pendiente`
 * **Los nueve contra los dos contratos no se dirimió**, y se reencuadró: el
   Fondo tiene UN convenio publicado como entidad contratante. `pendiente`
+* **El texto de ningún decreto se leyó**, por dos causas distintas: el Diario
+  Oficial contesta 502 y Presidencia pide CAPTCHA. `pendiente`
+* **Los expedientes RE-401 y RE-430 del Comunicado 36 no se miraron**, y son
+  control automático sobre decretos de la emergencia. `pendiente`
+* **El buscador de expedientes de la Secretaría de la Corte no se usó**, que es
+  lo que cerraría del todo el renglón de la ley de mérito. `pendiente`
 * **Nada se cargó al registro.** `pendiente`
