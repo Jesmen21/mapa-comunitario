@@ -140,6 +140,105 @@ un canal que no existe.
 
 ---
 
+## 3 · SECOP II y el Fondo Milagro · un cero que NO significa cero
+
+Se consultó el dataset **«SECOP II — Contratos Electrónicos» (`jbjy-vk9h`)**,
+hallado en el catálogo de `datos.gov.co` —no construido—, que trae
+`valor_del_contrato`, `valor_pagado` y `valor_facturado`. Es decir: **la cifra
+«girado» que el §2.6 del dossier da por desconocida tiene, en principio, dónde
+mirarse.**
+
+### 3.1 · Lo que hay, y es poco
+
+Buscando por entidad y por objeto, SECOP II devuelve **tres registros**, que son
+**DOS contratos**:
+
+| Entidad contratante | Referencia | Firma | Proveedor | Objeto |
+|---|---|---|---|---|
+| **MINISTERIO DE HACIENDA** (NIT 899999090) | **6.001-2026** | **2026-10-05** | **Fiduciaria Colombiana de Comercio Exterior** (Fiducoldex, 800178148) | **«Constitución de un PATRIMONIO AUTÓNOMO FONDO MILAGRO en los términos del Decreto Legislativo 1379 de 2026»** |
+| **PATRIMONIO AUTONOMO FONDO MILAGRO** (NIT 830054060) | **CONVENIO No 011-2026** | **2026-11-25** | **FONDO NACIONAL DE VIVIENDA** (Fonvivienda, 830121208) | aunar esfuerzos para la **atención habitacional de los hogares afectados** |
+
+**Los dos registros de Hacienda son el MISMO contrato en dos estados** —misma
+referencia, mismo `proceso_de_compra` (`CO1.BDOS.10972870`), misma `urlproceso`—:
+uno «En ejecución» y otro «enviado Proveedor». **Contarlos como dos sería la
+clase B**, dos codificaciones de un hecho. (De paso, un defecto del propio
+SECOP: el NIT del proveedor va `800178148` en uno y `8001781488` en el otro, con
+un dígito de más.)
+
+**Y confirma de fuente primaria** lo que el dossier tenía de prensa: **el Fondo
+lo crea el Decreto Legislativo 1379 de 2026**, citado en el objeto del contrato
+de constitución.
+
+**Dato nuevo, posterior a todo lo que la sonda alcanzó:** el convenio con
+Fonvivienda es del **25 de noviembre**, dos semanas después del corte del 11 de
+noviembre que el dossier cita, y va **hasta el 26 de noviembre de 2028**.
+
+### 3.2 · EL CERO, y por qué no se publica como cifra
+
+**Los dos contratos traen `valor_del_contrato`, `valor_pagado` y
+`valor_facturado` en CERO.**
+
+**No se publica «el Fondo Milagro ha pagado $0».** Sería exactamente la clase A,
+por quinta vez: *una cifra que sale mecánicamente bien y no significa lo que
+parece, porque su sentido depende de una condición que nadie comprobó*. Acá el
+discriminante **viene en el mismo objeto**:
+
+* **son instrumentos que no cargan valor.** Un contrato de **constitución de
+  fiducia** y un **convenio de aunar esfuerzos** no mueven plata por el campo
+  «valor del contrato»: la mueve el patrimonio autónomo por dentro. Un cero ahí
+  es la forma normal del instrumento, no una medición de desembolso;
+* **`origen_de_los_recursos` dice «Distribuido»** y **`nombre_ordenador_del_gasto`
+  dice «No definido»** en los dos. Un contrato que de verdad girara tendría
+  ordenador.
+
+**Conclusión honesta, y es una ausencia declarada y no un dato: SECOP II NO
+responde cuánto se giró.** El pendiente del §2.6 sigue abierto, pero su razón
+cambia: no es que nadie haya mirado, es que **el instrumento no expone esa cifra
+en esta fuente**. Dónde sí estaría: en los **informes mensuales al Congreso** que
+la adición presupuestal le impuso al Fondo.
+
+### 3.3 · Los nueve contratos contra los dos: SECOP no lo dirime, lo REENCUADRA
+
+El dossier deja abierta la contradicción entre **nueve** contratos adjudicados
+(Infobae, 11 de noviembre) y **dos** firmados (Fiducoldex al senador Ocampo, el
+mismo día). SECOP II no resuelve cuál tiene razón, y lo que muestra es otra cosa,
+que vale más:
+
+**Como entidad contratante, el Patrimonio Autónomo Fondo Milagro tiene publicado
+UN solo convenio.** Así que ni nueve ni dos: las cifras de prensa **no pueden
+estar contando contratos del Fondo en SECOP**, porque no existen.
+
+Y se ve dónde sí están. Buscando **demoliciones firmadas después del 1 de agosto
+de 2026 en Pereira y Cali** —las dos ciudades y el concepto que el gerente
+reportó al Congreso— aparecen contratos reales, **pero contratados por las
+ALCALDÍAS, no por el Fondo**:
+
+| Entidad | Referencia | Firma | Valor | **Pagado** |
+|---|---|---|---|---|
+| Municipio de Pereira | 6914-2026 | 2026-09-17 | **$8.000.000.000** | **$1.463.379.312** |
+| Municipio de Pereira | 6839-2026 | 2026-09-17 | $500.000.000 | $0 |
+| Cali · UAE Servicios Públicos | 4182.010.26.1.762-2026 | 2026-10-08 | **$7.999.950.000** | $0 |
+| Cali · Gestión del Riesgo | 4163.001.26.1.1113-2026 | **2026-11-27** | $3.708.021.522 | $0 |
+| Cali · Gestión del Riesgo | 4163.001.26.1.631-2026 | 2026-10-05 | $515.216.559 | $0 |
+
+**Ninguna de estas cifras coincide con las que el gerente reportó** ($4.624
+millones en Pereira, $2.815 millones en Cali). **Y no se concluye de ahí que el
+gerente se equivocara**: son **universos distintos** —él reportó procesos del
+Fondo, esto son contratos municipales— y es la pregunta de la v1085, *¿de qué
+mide cada una?*, no *¿cuál está mal?*.
+
+**Lo que sí se puede afirmar, y es nuevo:** hay **$1.463.379.312 efectivamente
+pagados** en una demolición en Pereira, por el municipio. Es la primera cifra de
+plata **girada** que aparece en una fuente primaria en todo el expediente.
+
+**Advertencia de método, que esta misma consulta se ganó:** buscar «1379» dentro
+del objeto trajo contratos de Casanare, del ITM y de una biblioteca de 2018 a
+2022 — **el patrón casó con números de referencia, no con el decreto**. Es el
+barrido propio que hay que comprobar contra lo que ya existe (v878, v891, v1053).
+Esos resultados se descartaron y no entran a ninguna cuenta.
+
+---
+
 ## 3 · Lo que esta tanda NO hace
 
 * **El articulado del PL 477 sigue sin leerse**, así que **el punto de Portafolio
@@ -152,4 +251,9 @@ un canal que no existe.
   es trabajo de una tanda. `pendiente`
 * **SECOP II está abierto y no se consultó todavía** — es el hilo 3.4 del
   dossier, el rastro del dinero del Fondo Milagro. `pendiente`
+* **«Cuánto se giró» del Fondo Milagro sigue sin respuesta**, y ahora con su
+  razón medida: el instrumento no expone esa cifra en SECOP II. La fuente que la
+  tendría son los informes mensuales al Congreso. `pendiente`
+* **Los nueve contra los dos contratos no se dirimió**, y se reencuadró: el
+  Fondo tiene UN convenio publicado como entidad contratante. `pendiente`
 * **Nada se cargó al registro.** `pendiente`
