@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrador · duelo de los primeros 90 días</title>
+<style>
+  :root{
+    --marfil:#F7F6F1; --ink:#152229; --ink-2:#5F6B72;
+    --bd:#DCD6CA; --bd2:#EAE5DB; --ac:#2E4257; --petroleo:#0A5678;
+    --ambar:#D99A32; --ambar-tx:#946A00; --gris-barra:#B9BFC4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--marfil);color:var(--ink);
+       font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+       padding:16px}
+  .wrap{max-width:720px;margin:0 auto}
+  h1{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--ink-2);font-size:13px;margin:0 0 18px}
+  .aviso{border:1px dashed var(--ambar);background:#FDF7EC;color:var(--ambar-tx);
+         padding:10px 12px;border-radius:8px;font-size:13px;margin:0 0 20px}
+  .fila{border:1px solid var(--bd);background:#fff;border-radius:10px;
+        padding:13px 14px;margin:0 0 12px}
+  .fila.rechazada{border-style:dashed;background:#FBFAF7;opacity:.95}
+  .ind{font-weight:600;font-size:15px;margin:0 0 2px}
+  .chip{display:inline-block;font-size:11px;letter-spacing:.02em;text-transform:uppercase;
+        border:1px solid var(--bd);border-radius:999px;padding:2px 8px;color:var(--ink-2);
+        background:var(--bd2);margin:0 0 9px}
+  .chip.distinta{border-color:var(--ambar);color:var(--ambar-tx);background:#FDF7EC}
+  .par{display:grid;grid-template-columns:118px 1fr 88px;gap:7px 9px;align-items:center}
+  .et{font-size:12px;color:var(--ink-2);text-align:right}
+  .pista{background:var(--bd2);border-radius:4px;height:19px;position:relative;overflow:hidden}
+  .barra{height:100%;border-radius:4px;background:var(--gris-barra)}
+  .barra.a{background:var(--ac)}
+  .barra.b{background:var(--petroleo)}
+  .barra.adversa{background:var(--ambar)}
+  .val{font-size:13px;font-variant-numeric:tabular-nums;font-weight:600}
+  .pie{font-size:12px;color:var(--ink-2);margin:9px 0 0;padding-top:8px;
+       border-top:1px solid var(--bd2)}
+  .pie b{color:var(--ink);font-weight:600}
+  .sentido{font-size:12px;margin:6px 0 0}
+  .sentido.neutro{color:var(--ink-2)}
+  .sentido.adverso{color:var(--ambar-tx);font-weight:600}
+  .ret{border:1px solid var(--bd);border-radius:10px;padding:13px 14px;background:#FBFAF7}
+  .ret h2{font-size:14px;margin:0 0 8px}
+  .ret li{font-size:13px;color:var(--ink-2);margin:0 0 5px}
+  h2.sec{font-size:14px;margin:24px 0 10px;color:var(--ink-2);
+         text-transform:uppercase;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Duelo de los primeros 90 días</h1>
+  <p class="sub">Borrador visual · 1 de diciembre de 2026 · no está conectado al módulo</p>
+
+  <div class="aviso">
+    <b>Qué es y qué no.</b> Solo entran filas con <b>fuente primaria</b> y
+    <b>ventana declarada</b>. Las barras son neutras por defecto; el color aparece
+    únicamente cuando el sentido del cambio es inequívoco. Las filas favorables y las
+    adversas se muestran por igual. <b>Lo que no se pudo verificar NO está dibujado</b>
+    — está abajo, dicho. <b>De los seis indicadores pedidos se verificaron dos</b>
+    (tasa de cambio e inflación, ésta en tres medidas); los otros cuatro se retuvieron.
+  </div>
+
+  <h2 class="sec">Filas verificadas</h2>
+
+  <!-- ── TRM ── -->
+  <div class="fila">
+    <p class="ind">Tasa de cambio representativa (TRM)</p>
+    <span class="chip">Misma ventana</span>
+    <div class="par">
+      <span class="et">7 ago 2026<br><small>día 1</small></span>
+      <div class="pista"><div class="barra a" style="width:95.2%"></div></div>
+      <span class="val">$3.157,43</span>
+
+      <span class="et">14 nov 2026<br><small>día 100</small></span>
+      <div class="pista"><div class="barra b" style="width:100%"></div></div>
+      <span class="val">$3.316,70</span>
+    </div>
+    <p class="sentido neutro">
+      +5,04 %. <b>Barra neutra a propósito:</b> un peso más débil encarece lo importado
+      y favorece a quien exporta. El sentido <b>no es inequívoco</b>, así que no se
+      colorea.
+    </p>
+    <p class="pie">
+      <b>Fuente:</b> serie oficial de TRM, <i>datos.gov.co</i> (32sa-8pi3), leída el
+      1 dic 2026 · <b>Ventana:</b> los dos puntos son del mismo mandato ·
+      <b>Nota:</b> en el periodo la TRM osciló entre $3.048,12 y $3.630,89, así que
+      <b>una fecha elegida a conveniencia da cualquier resultado</b>.
+    </p>
+  </div>
+
+  <!-- ── IPC mensual ── -->
+  <div class="fila">
+    <p class="ind">Inflación mensual de octubre</p>
+    <span class="chip">Contra el mismo periodo del año anterior</span>
+    <div class="par">
+      <span class="et">oct 2025</span>
+      <div class="pista"><div class="barra a" style="width:90%"></div></div>
+      <span class="val">0,18 %</span>
+
+      <span class="et">oct 2026</span>
+      <div class="pista"><div class="barra adversa" style="width:100%"></div></div>
+      <span class="val">0,20 %</span>
+    </div>
+    <p class="sentido adverso">
+      Sube 0,02 puntos. Más inflación es inequívocamente adverso, por eso lleva color.
+      <b>Pero la diferencia es diminuta</b> y el propio DANE advierte del redondeo:
+      no sostiene un titular.
+    </p>
+    <p class="pie">
+      <b>Fuente:</b> DANE, anexo <i>anex-IPC-Variacion-oct2026.xlsx</i>, actualizado
+      el 9 nov 2026 · <b>Ventana:</b> mes contra el mismo mes del año anterior.
+    </p>
+  </div>
+
+  <!-- ── IPC año corrido ── -->
+  <div class="fila">
+    <p class="ind">Inflación en año corrido (enero – octubre)</p>
+    <span class="chip">Contra el mismo periodo del año anterior</span>
+    <div class="par">
+      <span class="et">ene–oct 2025</span>
+      <div class="pista"><div class="barra a" style="width:79.8%"></div></div>
+      <span class="val">4,74 %</span>
+
+      <span class="et">ene–oct 2026</span>
+      <div class="pista"><div class="barra adversa" style="width:100%"></div></div>
+      <span class="val">5,94 %</span>
+    </div>
+    <p class="sentido adverso">
+      +1,20 puntos. Sentido inequívoco y magnitud que sí significa algo.
+    </p>
+    <p class="pie">
+      <b>Fuente:</b> DANE, mismo anexo. El 5,94 % viene publicado; <b>el 4,74 % lo
+      calculamos</b> encadenando los diez meses de 2025 del propio anexo, porque el
+      DANE publica el año corrido de 2025 ya cerrado a diciembre. <b>Queda dicho
+      porque es una cifra derivada, no leída.</b>
+    </p>
+  </div>
+
+  <!-- ── IPC anual ── -->
+  <div class="fila">
+    <p class="ind">Inflación anual a octubre</p>
+    <span class="chip">Contra el mismo periodo del año anterior</span>
+    <div class="par">
+      <span class="et">índice oct 2025</span>
+      <div class="pista"><div class="barra a" style="width:94.1%"></div></div>
+      <span class="val">151,76</span>
+
+      <span class="et">índice oct 2026</span>
+      <div class="pista"><div class="barra adversa" style="width:100%"></div></div>
+      <span class="val">161,32</span>
+    </div>
+    <p class="sentido adverso">
+      <b>6,30 %</b> exacto. Esta fila existe sobre todo para <b>dirimir una cifra en
+      circulación</b>: el 6,30 % es correcto y <b>el 6,03 % que circula no corresponde
+      a la variación anual de octubre</b>.
+    </p>
+    <p class="pie">
+      <b>Fuente:</b> DANE, anexo <i>anex-IPC-Indices-oct2026.xlsx</i>. Se calculó con
+      el cociente de índices, <b>no encadenando mensuales redondeados</b>, porque el
+      cociente es exacto · <b>Ventana:</b> doce meses cerrados a octubre.
+    </p>
+  </div>
+
+  <h2 class="sec">Fila rechazada · así se ve la trampa</h2>
+
+  <div class="fila rechazada">
+    <p class="ind">Inflación en año corrido · <b>comparación inválida</b></p>
+    <span class="chip distinta">Ventanas distintas</span>
+    <div class="par">
+      <span class="et">«2025»</span>
+      <div class="pista"><div class="barra" style="width:85.9%"></div></div>
+      <span class="val">5,10 %</span>
+
+      <span class="et">«2026»</span>
+      <div class="pista"><div class="barra" style="width:100%"></div></div>
+      <span class="val">5,94 %</span>
+    </div>
+    <p class="sentido neutro">
+      Las dos cifras están publicadas por el DANE y <b>aun así no se pueden
+      comparar</b>: el 5,10 % es <b>enero–diciembre</b> de 2025 y el 5,94 % es
+      <b>enero–octubre</b> de 2026. Son <b>doce meses contra diez</b>.
+    </p>
+    <p class="pie">
+      <b>Por qué se dibuja igual:</b> es exactamente la mezcla de la imagen que
+      circula, que compara el <b>fin</b> del gobierno anterior con el <b>día 100</b>
+      de este bajo el rótulo «en 100 días». <b>Barras grises y rótulo ámbar: el
+      gráfico la muestra para rechazarla, no para usarla.</b>
+    </p>
+  </div>
+
+  <h2 class="sec">Retenido · pedido y no verificado</h2>
+
+  <div class="ret">
+    <h2>Cuatro indicadores que NO se dibujan, y por qué</h2>
+    <ul>
+      <li><b>Reclutamiento de menores</b> — circulan tres cifras incompatibles
+        (+152 %, +131 %, y 74→162 que da +119 %). <b>Tres números para un hecho es
+        señal de que miden cosas distintas</b>, y ninguno se pudo contrastar.</li>
+      <li><b>Atentados</b> — 339 contra 84 <b>sin fuente hallada</b>; la FIP da
+        +44,4 % para ago–sep contra 2025, que es <b>otra ventana</b>.</li>
+      <li><b>Uniformados asesinados</b> — 25 al 30 sep contra 38, y 213 heridos
+        «~90 días»: <b>la ventana del segundo dato no está declarada</b>.</li>
+      <li><b>Cocaína incautada</b> — 36,6 t en septiembre contra un promedio de
+        82,4 t (ago 2025–ago 2026), y otra fuente da 70 t del 7 al 31 ago.
+        <b>Un mes contra un promedio de trece no es un duelo</b>; y 24 días
+        tampoco es un mes.</li>
+    </ul>
+    <p class="pie" style="border-top:1px solid var(--bd);margin-top:10px">
+      <b>Causa única y concreta:</b> <i>mindefensa.gov.co</i> y <i>policia.gov.co</i>
+      ya están permitidos y <b>responden, pero sirven sus páginas con JavaScript</b>,
+      y sus series mensuales no se alcanzaron en esta tanda. <b>No es que las cifras
+      sean falsas: es que no se verificaron.</b> Mientras no se contrasten, no entran.
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
